@@ -1,0 +1,14 @@
+[Unit]
+Description=Splash screen
+DefaultDependencies=no
+#After=local-fs.target
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/fim -a -q /home/pi/splash-screen-logo.jpg
+StandardInput=tty
+StandardOutput=tty
+
+[Install]
+WantedBy=sysinit.target
+
